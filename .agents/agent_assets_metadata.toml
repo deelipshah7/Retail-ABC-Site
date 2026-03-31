@@ -1,0 +1,26 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "a53E9SmMLFZRnNShN_8FA"
+uri = "file://artifacts/abc-store/public/banner-1.png"
+type = "image"
+title = "Fresh vegetables banner"
+
+[[generated]]
+id = "TEyfvADPQEu0-z-ijLGxO"
+uri = "file://artifacts/abc-store/public/banner-2.png"
+type = "image"
+title = "Fresh fruit banner"
+
+[[generated]]
+id = "tvvBDhsx9XFz9pplJdDlm"
+uri = "file://artifacts/abc-store/public/product-apples.png"
+type = "image"
+title = "Apples pack"
+
+[[generated]]
+id = "Sy0wsiSB_aghPYQVTmiMb"
+uri = "file://artifacts/abc-store/public/product-milk.png"
+type = "image"
+title = "Milk bottle"
